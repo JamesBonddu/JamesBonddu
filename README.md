@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JamesBonddu/JamesBonddu/main/assets/banner-dark.png">
-    <img alt="Du Wenkai — Embodied AI Data Infrastructure" src="https://raw.githubusercontent.com/JamesBonddu/JamesBonddu/main/assets/banner-light.png" width="100%">
+    <img alt="JSDu — Embodied AI Data Infrastructure" src="https://raw.githubusercontent.com/JamesBonddu/JamesBonddu/main/assets/banner-light.png" width="100%">
   </picture>
 </p>
 
@@ -29,8 +29,7 @@
 
 ---
 
-**杜文凯 · Du Wenkai** — 具身智能数据基础设施 · 资深产品负责人 / 技术架构
-`Shenzhen, China` · **面向全球岗位** · 接受跨时区与跨地域的协作与派遣
+**JSDu** — 具身智能数据基础设施 · 资深产品负责人 / 技术架构·
 
 ## 我在做什么
 
@@ -56,20 +55,6 @@
 
 两个平台共用元数据与验收口径，避免生产侧与训练侧的语义断裂；版本冻结 + 血缘追溯让评测结果可定位到具体数据批次。
 
-## 履历
-
-- `2025.03 — now` **比亚迪股份有限公司 · BYD Company Limited** · 产品经理 / 研发架构 · 50+ 人团队 · 2 个平台
-- `2020.06 — 2024.12` **图灵人工智能研究院（南京） · Turing AI Institute (Nanjing)** · 平台架构与后端 · 5 条产品线
-- `2017.03 — 2019.07` **北京安天网络安全技术有限公司 · Beijing Antiy Network Security** · 安全研发
-
-<details>
-<summary>代表项目 / Selected work</summary>
-
-- **具身智能数据平台**：主导产品定义与研发架构设计，落地多模态具身数据湖底座、具身算子编排、数据集版本与血缘；平台定位收敛为「数据管线 + 数据资产」，完成私有化交付并支撑训练侧按版本取数。
-- **具身数据采集运营管理平台**：从 0 到 1 建成具备多工厂排产、产能看板、质量门禁与合规脱敏能力的采集生产管理平台，保障 **1.5 万小时**工业具身智能数据采集与运营交付。
-- **算力云平台 / 灵犀工场**：主导 NetBird 跨地域组网、MinIO / JuiceFS 存储选型与上云架构；打通「训练数据接入 → 微调 → 评估 → 推理服务 → 部署」全链路，在 3 家法院完成私有化部署、服务上千名法官。
-- **南京高新区高质量发展信息化基础平台**：基于 DataX 二次开发 + DolphinScheduler + Byzer 治理 6 类多源异构数据，系统稳定运行 2 年以上并通过三级等保（MLPS Level 3）。
-- **南京市「宁搏疫」疫情防控一体化平台**：打通公安 / 交通 / 卫健数据交换共享，覆盖 3 类部门数据与 19 个功能模块，支撑上万名防疫工作人员。
 
 </details>
 
