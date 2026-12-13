@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="杜文凯 · 具身智能数据基础设施｜产品与架构 · 面向全球岗位">
+<title>杜文凯 · 具身智能数据基础设施｜产品与架构</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<canvas id="scene"></canvas>
+<div id="grain"></div>
+<div id="vignette"></div>
+
+<header class="topbar" id="topbar">
+  <a class="mark" href="#top" data-key="mark"><i>DWK</i>杜文凯</a>
+  <nav class="nav">
+    <a href="#position" data-sec="position" data-key="nav.position">定位</a>
+    <a href="#system" data-sec="system" data-key="nav.system">体系</a>
+    <a href="#career" data-sec="career" data-key="nav.career">履历</a>
+    <a href="#capability" data-sec="capability" data-key="nav.capability">能力</a>
+    <a href="#contact" data-sec="contact" data-key="nav.contact">联系</a>
+    <a class="status" href="#system"><i></i><span data-key="status">系统在线</span></a>
+    <button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    <a class="print" href="javascript:window.print()" data-key="nav.print">打印 / PDF</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" id="top">
+    <div class="kicker" data-key="hero.kicker">Embodied AI · Data Infrastructure · Worldwide</div>
+    <h1>杜文凯</h1>
+    <div class="latin">DU&nbsp; WENKAI</div>
+    <h2 class="slogan" data-key="hero.slogan">为机器点燃火种，与人类智慧同行。</h2>
+    <p class="subslogan" data-key="hero.subslogan">从它的视角学习，陪它一同成长。</p>
+    <div class="role" data-key="hero.role">具身智能数据基础设施 &nbsp;·&nbsp; <em>资深产品负责人 / 技术架构</em></div>
+    <div class="rule"></div>
+    <p class="manifesto" data-key="hero.manifesto">把真实世界的动作，变成可复现、可追溯、可供训练的数据资产。<br>
+      从采集现场的生产组织，到多模态数据湖、算子编排与版本化供给，负责产品定义、架构取舍与交付闭环。</p>
+
+    <div class="contact">
+      <div><span>Mobile</span><b>176 0048 2090</b></div>
+      <div><span>Email</span><b>306211150@qq.com</b></div>
+      <div><span>WeChat</span><b>YC_DWK</b></div>
+    </div>
+
+    <div class="scrollcue"><i></i>SCROLL</div>
+  </section>
+
+  <!-- ============ 01 个人定位 / 愿景 ============ -->
+  <section class="pad" id="position">
+    <div class="eyebrow reveal"><span class="num">01</span><span class="zh" data-key="s1.title">定位 · 愿景</span><span class="en">Positioning &amp; Vision</span></div>
+
+    <p class="lede vision reveal" data-key="s1.vision">不是造物者与造物，<br>
+      而是同一世界里<em>初识的朋友</em>。</p>
+
+    <p class="sublede reveal" data-key="s1.bridge">要为机器点燃火种，先得从它的视角看世界：把物理世界的每一次触碰、犹豫与纠错，变成可复现、可追溯、可供学习的数据，陪它在真实场景里一同成长。这是我这些年做的事：从采集现场的生产组织，到多模态数据湖、算子编排与版本化供给，负责产品定义、架构取舍与交付闭环。</p>
+
+    <p class="global-line reveal" data-key="s1.global">面向全球岗位 · 接受跨时区与跨地域的协作与派遣</p>
+
+    <div class="metrics reveal">
+      <div class="metric"><div class="v" data-key="m1.v">9<small>年+</small></div><div class="k" data-key="m1.k">软件开发与数据平台</div></div>
+      <div class="metric"><div class="v" data-key="m2.v">1.5<small>万小时</small></div><div class="k" data-key="m2.k">工业具身数据采集保障</div></div>
+      <div class="metric"><div class="v" data-key="m3.v">2<small>个平台</small></div><div class="k" data-key="m3.k">具身数据侧 0 → 1 主导</div></div>
+      <div class="metric"><div class="v" data-key="m4.v">5<small>条产品线</small></div><div class="k" data-key="m4.k">同一单位并行承担</div></div>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar reveal"><div class="idx">I / PRODUCT</div><h3 data-key="p1.h">产品定义</h3><p data-key="p1.p">立项论证与平台边界、模块拆解与算子契约、标签体系与验收口径、MVP 与版本路线图；对标厂商路线后做「通用能力下沉、业务规则上移」的架构取舍。</p></div>
+      <div class="pillar reveal"><div class="idx">II / ARCHITECTURE</div><h3 data-key="p2.h">架构设计</h3><p data-key="p2.p">多层技术架构统一数据处理管线；多模态数据湖、DAG 算子编排、数据集版本与血缘、失败样本回流；服务接口、组件选型与方案 / 代码评审。</p></div>
+      <div class="pillar reveal"><div class="idx">III / DELIVERY</div><h3 data-key="p3.h">组织与交付</h3><p data-key="p3.p">带领研发团队完成任务分解、排期、评审与带教；统筹多工厂场景采集窗口、产能看板与异常升级机制，建立跨组织按日 / 周推进的交付节奏。</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 02 体系 ============ -->
+  <section class="pad" id="system">
+    <div class="eyebrow reveal"><span class="num">02</span><span class="zh" data-key="s2.title">体系</span><span class="en">System &amp; Data Loop</span></div>
+
+    <div class="loop reveal">
+      <div class="cap"><strong data-key="s2.loop">具身智能多模态数据闭环</strong><span>From Physical Interaction to Reproducible Training Data</span></div>
+      <div class="flow">
+        <div class="step"><span class="t">01</span><span class="n" data-key="f1.n">采集</span><span class="d" data-key="f1.d">场景 / 技能<br>真机 · 遥操作</span></div>
+        <div class="step"><span class="t">02</span><span class="n" data-key="f2.n">清洗</span><span class="d" data-key="f2.d">跨模态时间对齐<br>入库前质量门禁</span></div>
+        <div class="step"><span class="t">03</span><span class="n" data-key="f3.n">预标 / 精标</span><span class="d" data-key="f3.d">自动预标与<br>人工精修双轨</span></div>
+        <div class="step"><span class="t">04</span><span class="n" data-key="f4.n">质检</span><span class="d" data-key="f4.d">质检分级<br>合规脱敏前置</span></div>
+        <div class="step"><span class="t">05</span><span class="n" data-key="f5.n">版本化数据集</span><span class="d" data-key="f5.d">元数据 · 血缘<br>版本冻结</span></div>
+        <div class="step"><span class="t">06</span><span class="n" data-key="f6.n">训练供给</span><span class="d" data-key="f6.d">按训练任务编排<br>按版本取数</span></div>
+        <div class="step"><span class="t">07</span><span class="n" data-key="f7.n">评测回流</span><span class="d" data-key="f7.d">难例 / 失败样本<br>闭环迭代</span></div>
+      </div>
+    </div>
+
+    <div class="arch reveal">
+      <div class="node">
+        <div class="tag">Upstream / Production</div>
+        <h4 data-key="a1.h">具身数据采集运营管理平台</h4>
+        <div class="en">Collection &amp; Delivery Operations</div>
+        <p data-key="a1.p">天启管线的上游供数侧。把「场景 / 技能 → 采集任务 → 终端与人员排班 → 现场质控 → 验收交付」固化为可排期、可计量、可追溯的生产流程。</p>
+        <ul>
+          <li data-key="a1.l1"><span>01</span>采集规范与 SOP、场景 / 技能标签模板、验收口径与交付标准</li>
+          <li data-key="a1.l2"><span>02</span>按「场景—任务—技能—片段」拆解任务，入库前门禁与合规脱敏</li>
+          <li data-key="a1.l3"><span>03</span>任务编排、终端接入与弱网回传、多工厂进度与产能看板、权限审计</li>
+          <li data-key="a1.l4"><span>04</span>统一现场元数据，每段数据可追溯至采集任务；与天启交接接口</li>
+        </ul>
+      </div>
+      <div class="bridge">→<i>METADATA</i></div>
+      <div class="node">
+        <div class="tag">Core / Data Pipeline</div>
+        <h4 data-key="a2.h">天启具身智能数据平台</h4>
+        <div class="en">Multimodal Data Lake &amp; Pipeline</div>
+        <p data-key="a2.p">位于采集与训练之间的数据湖底座。原始真机数据经清洗、标注、质检加工为版本化数据集，按训练任务编排供给、按评测回流难例，以统一元数据、血缘与版本冻结保证训练可复现。</p>
+        <ul>
+          <li data-key="a2.l1"><span>01</span>产品定义与研发架构设计、服务接口与组件选型</li>
+          <li data-key="a2.l2"><span>02</span>多模态具身数据湖底座、具身算子编排</li>
+          <li data-key="a2.l3"><span>03</span>数据集版本与血缘、训练可复现</li>
+          <li data-key="a2.l4"><span>04</span>平台定位收敛为「数据管线 + 数据资产」，形成架构与版本路线图</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="notes reveal">
+      <div class="note"><b data-key="n1.b">共享口径</b><p data-key="n1.p">两个平台上下游衔接，共用元数据与验收口径，避免生产侧与训练侧的语义断裂。</p></div>
+      <div class="note"><b data-key="n2.b">可复现性</b><p data-key="n2.p">版本冻结 + 血缘追溯，使训练侧按版本取数，评测结果可定位到具体数据批次。</p></div>
+      <div class="note"><b data-key="n3.b">规模化</b><p data-key="n3.p">形成「采集计划 → 任务执行 → 过程质控 → 验收交付 → 训练回流」可复用运营体系。</p></div>
+    </div>
+
+  </section>
+
+  <!-- ============ 03 履历 ============ -->
+  <section class="pad" id="career">
+    <div class="eyebrow reveal"><span class="num">03</span><span class="zh" data-key="s3.title">履历</span><span class="en">Professional Record</span></div>
+
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="side">
+          <div class="period">2025.03 — 至今</div>
+          <div class="org" data-key="j1.org">比亚迪股份有限公司</div>
+          <div class="meta" data-key="j1.meta">产品经理 / 研发组长<br>具身智能数据平台方向</div>
+          <div class="scale" data-key="j1.scale">50+ 人团队 · 2 个平台</div>
+        </div>
+        <div class="body">
+          <p class="roleline" data-key="j1.role">主导 2 个平台：采集运营管理平台负责生产交付，天启负责数据加工与训练供数；上下游衔接、共用元数据与验收口径。本人承担产品定义与研发架构设计，并带领研发团队完成立项至私有化交付。</p>
+
+          <div class="project">
+            <h4 data-key="j1.p1.h"><em>P / 01</em>天启具身智能数据平台 · 数据管线</h4>
+            <p class="brief" data-key="j1.p1.b">具身智能多模态数据湖底座，<b>位于采集与训练之间</b>；把采集的原始数据经清洗、标注、质检加工为版本化数据集，按训练任务编排供给、按评测回流难例。主导产品定义与研发架构设计，带领多人研发团队完成立项至私有化交付。</p>
+            <ul>
+              <li data-key="j1.p1.l1"><b>总体架构与核心研发：</b>主导产品定义与研发架构设计、服务接口与组件选型；落地多模态具身数据湖底座、具身算子编排、数据集版本与血缘；承担核心设计与方案 / 代码评审。</li>
+              <li data-key="j1.p1.l2"><b>团队带领与交付：</b>带领研发团队完成任务分解、排期、评审，统筹干系方完成私有化交付。</li>
+            </ul>
+            <div class="gain" data-key="j1.p1.g"><span>RESULT</span>平台定位收敛为「数据管线 + 数据资产」，形成相应的架构与版本路线图；落地统一数据处理管线，实现版本化数据集供给与训练可复现，完成私有化交付、支撑训练侧按版本取数。</div>
+          </div>
+
+          <div class="project">
+            <h4 data-key="j1.p2.h"><em>P / 02</em>具身数据采集运营管理平台 · 采集与交付</h4>
+            <p class="brief" data-key="j1.p2.b">天启管线的上游供数侧。把「场景 / 技能 → 采集任务 → 终端与人员排班 → 现场质控 → 验收交付」固化为可排期、可计量、可追溯的生产流程，统一采集规范、验收口径与合规脱敏。主导产品定义与研发架构设计，搭建数据采集运营团队和系统完成 0 到 1 与规模化运营交付。</p>
+            <ul>
+              <li data-key="j1.p2.l1"><b>运营体系与产品定义：</b>主导采集规范与 SOP、场景 / 技能标签模板、验收口径与交付标准；按「场景—任务—技能—片段」拆解任务，设计入库前质量门禁与合规脱敏前置。</li>
+              <li data-key="j1.p2.l2"><b>平台研发与数据交接：</b>主导任务编排、终端接入与弱网回传、多工厂场景进度与产能看板、权限与审计，及与天启的交接接口；统一现场元数据。</li>
+              <li data-key="j1.p2.l3"><b>带队与生产组织：</b>建立采集排产、产能看板与异常升级机制；协调多工厂场景采集窗口与产线排产冲突，统筹干系方按日 / 周节奏推进交付。</li>
+            </ul>
+            <div class="gain" data-key="j1.p2.g"><span>RESULT</span>保障 <b>1.5 万小时</b>工业具身智能数据采集与运营交付；从 0 到 1 建成具备多工厂排产、产能看板、质量门禁与合规脱敏能力的采集生产管理平台，数据可追溯、可审计并按质按量供数。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="job reveal">
+        <div class="side">
+          <div class="period">2020.06 — 2024.12</div>
+          <div class="org" data-key="j2.org">图灵人工智能研究院（南京）有限公司</div>
+          <div class="meta" data-key="j2.meta">平台架构与后端研发</div>
+          <div class="scale" data-key="j2.scale">10+ 人团队 · 5 条产品线</div>
+        </div>
+        <div class="body">
+          <p class="roleline" data-key="j2.role">承担算力云平台、灵犀工场、政务数据平台等 5 条产品线；算力云平台为底层算力 / 数据底座，灵犀工场为运行其上的模型训练平台。</p>
+
+          <div class="project">
+            <h4 data-key="j2.p1.h"><em>P / 01</em>算力云平台 · 算力与非结构化数据底座</h4>
+            <p class="brief" data-key="j2.p1.b">省级数据要素与 AI 研发基础设施，承载上层训练平台；负责整体架构、网络与存储方案设计与落地。</p>
+            <ul>
+              <li data-key="j2.p1.l1">主导 <b>NetBird</b> 跨地域组网打通多机房 / 多租户算力与数据访问通道；主导 <b>MinIO / JuiceFS</b> 存储选型落地，构建统一非结构化存储层。</li>
+              <li data-key="j2.p1.l2">主导「灵犀工场」上云架构设计与迁移，统一容器化、私有化与云上部署形态。</li>
+            </ul>
+            <div class="gain" data-key="j2.p1.g"><span>RESULT</span>统一 3 类部署形态，支撑上云及法院、政务客户内网独立交付；统筹多机房 / 多租户算力、存储与网络资源，对齐基础设施、平台与应用三层依赖。</div>
+          </div>
+
+          <div class="project">
+            <h4 data-key="j2.p2.h"><em>P / 02</em>灵犀工场 · 一站式大模型训练与数据平台（核心项目）</h4>
+            <p class="brief" data-key="j2.p2.b">面向企业开发者的 LLM 微调训练平台，提供数据集管理、精细微调、模型评估与部署推理全流程；线上 lx.ainanjing.org.cn。主导架构设计与核心开发。</p>
+            <ul>
+              <li data-key="j2.p2.l1">打通「训练数据接入与管理 → 训练 / 微调 → 模型评估 → 推理服务 → 部署上线」全链路；实现训练数据管理、RAG 知识库召回（苏州中院）、推理加速与可观测性。</li>
+              <li data-key="j2.p2.l2">完成容器化与私有化方案，支撑法院、政务客户内网隔离环境独立交付与运维；协调 3 家法院与政务客户的内网部署排期、验收与运维对接。</li>
+            </ul>
+            <div class="gain" data-key="j2.p2.g"><span>RESULT</span>内置十余种开源大模型的一站式训练能力；在苏州中院、相城法院、南通法院 3 家法院完成私有化部署，服务上千名法官并在苏州全市推广；落地「宁畅运」与栖霞「掌上云」2 个政务场景；受邀在 Zilliz Unstructured Data Meetup 做技术分享。</div>
+          </div>
+
+          <div class="project">
+            <h4 data-key="j2.p3.h"><em>P / 03</em>南京高新区高质量发展信息化基础平台 · 多源数据治理</h4>
+            <p class="brief" data-key="j2.p3.b">汇聚企业经营、园区地理、政策、招商、产业、OA 等多源异构数据，构建企业画像、产业地图与指标分析体系；线上 njgxq.org.cn。</p>
+            <ul>
+              <li data-key="j2.p3.l1">基于 <b>DataX</b> 二次开发实现多源数据传输、转换与清洗；<b>DolphinScheduler</b> 编排 ETL、<b>Byzer</b> 搭建指标平台；运维 CDH 集群、CAS 打通子系统；AWVS 安全扫描与漏洞修复。</li>
+              <li data-key="j2.p3.l2">协调管委会多部门数据源口径与 OA 等子系统接入，配合安全团队完成等保整改。</li>
+            </ul>
+            <div class="gain" data-key="j2.p3.g"><span>RESULT</span>接入 6 类多源异构数据，服务管委会日常招商营商数据维护；系统稳定运行 2 年以上，完成三级等保检测验证。</div>
+          </div>
+
+          <div class="project">
+            <h4 data-key="j2.p4.h"><em>P / 04</em>其他相关项目</h4>
+            <ul>
+              <li data-key="j2.p4.l1"><b>AI 画灵（多模态 AIGC 创作平台）：</b>整合 AIGC 与多模态内容，负责技术调研与架构设计；覆盖 6 类生成能力（文生图 / 图生图 / 图融合 / 高清化 / 局部生成等）。</li>
+              <li data-key="j2.p4.l2"><b>南京市「宁搏疫」疫情防控一体化平台：</b>打通公安 / 交通 / 卫健数据交换共享，完成防疫数据采集、ETL 与数仓建设；覆盖 3 类部门数据与 19 个功能模块，支撑上万名防疫工作人员，入口接入「我的南京」App。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <div class="job reveal">
+        <div class="side">
+          <div class="period">2017.03 — 2019.07</div>
+          <div class="org" data-key="j4.org">北京安天网络安全技术有限公司</div>
+          <div class="meta" data-key="j4.meta">安全研发</div>
+          <div class="scale" data-key="j4.scale">30+ 人团队</div>
+        </div>
+        <div class="body">
+          <div class="project">
+            <h4 data-key="j4.p1.h"><em>P / 01</em>安天追影威胁分析系统</h4>
+            <p class="brief" data-key="j4.p1.b">面向恶意代码分析的威胁分析系统，参与 CNCERT 数据交换项目与恶意代码分析引擎相关工作。</p>
+            <ul>
+              <li data-key="j4.p1.l1">负责样本 / 网络特征抽取、代码结构相似性同源分析与攻击源同源溯源，基于 ATT&amp;CK 等威胁框架完成行为阶段映射；维护天融信 OEM 磁盘加密版本。</li>
+            </ul>
+            <div class="gain" data-key="j4.p1.g"><span>RESULT</span>完成威胁行为阶段映射与 OEM 版本维护，沉淀特征工程与数据安全能力。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 能力 ============ -->
+  <section class="pad" id="capability">
+    <div class="eyebrow reveal"><span class="num">04</span><span class="zh" data-key="s4.title">能力</span><span class="en">Capabilities</span></div>
+
+    <div class="cap-grid reveal">
+      <div class="cap-cell">
+        <div class="h">01 / Data Platform</div><h4 data-key="k1.h">数据平台底座</h4>
+        <div class="tags"><span>Python</span><span>Go</span><span>Java</span><span>MinIO / JuiceFS</span><span>Redis</span><span>MySQL / PostgreSQL</span><span>MongoDB</span><span>Milvus</span></div>
+      </div>
+      <div class="cap-cell">
+        <div class="h">02 / Orchestration &amp; Governance</div><h4 data-key="k2.h">编排与治理</h4>
+        <div class="tags"><span>DolphinScheduler / Airflow</span><span>DataX 二次开发</span><span>CDH / Hive / Byzer</span><span>FineBI / DataStudio</span><span>Metadata / Lineage / Versioning</span></div>
+      </div>
+      <div class="cap-cell">
+        <div class="h">03 / Delivery &amp; Compliance</div><h4 data-key="k3.h">部署与合规</h4>
+        <div class="tags"><span>Kubernetes / Docker</span><span>On-prem Delivery</span><span>CI/CD</span><span>NetBird</span><span>Observability</span><span>MLPS Level 3 · CAS / AWVS</span></div>
+      </div>
+      <div class="cap-cell">
+        <div class="h">04 / Embodied Toolchain</div><h4 data-key="k4.h">具身工具链</h4>
+        <div class="tags"><span>ROS 2</span><span>LeRobot / HDF5</span><span>UMI / VR Teleop</span><span>Teleoperation</span><span>Sim2Real</span></div>
+      </div>
+    </div>
+
+    <div class="domain reveal">
+      <div class="lbl"><span data-key="d1.h">领域认知</span><small>DOMAIN KNOW-HOW</small></div>
+      <p data-key="d1.p">主导「采集 → 清洗 → 预标 / 精标 → 质检 → 版本化数据集 → 训练供给 → 评测回流」全链路；理解遥操作（Teleoperation）、真机 / 仿真 Demonstration 取舍与 <em>Sim2Real Gap</em>，熟悉 <em>RGB-D / 点云、关节编码器与 IMU、六维力 / 力矩、视触觉</em>等多模态接入与跨模态时间对齐；掌握原子技能标签、自动预标与人工精修双轨、质检分级、数据集版本与血缘、失败样本回流，具备工业场景合规脱敏与规模化运营交付经验。</p>
+    </div>
+
+    <div class="domain reveal">
+      <div class="lbl"><span data-key="d2.h">组织与影响</span><small>LEADERSHIP</small></div>
+      <p data-key="d2.p">3 个平台级产品从 0 到 1 主导架构落地、同一单位并行承担 5 条产品线；在天启与采集运营管理两个平台主导产品定义与研发架构设计，带领多人研发团队完成任务分解、排期、方案 / 代码评审与带教，统筹多工厂场景采集运营交付节奏。落地案例：<em>3 家法院私有化部署服务上千名法官、19 个政务模块支撑上万名工作人员、系统稳定运行 2 年以上并通过三级等保</em>，以及 Zilliz Unstructured Data Meetup 技术分享。</p>
+    </div>
+  </section>
+
+  <!-- ============ 05 联系 ============ -->
+  <section class="pad footpad" id="contact">
+    <div class="eyebrow reveal"><span class="num">05</span><span class="zh" data-key="s5.title">联系</span><span class="en">Contact</span></div>
+
+    <div class="contact-end reveal">
+      <div class="line"></div>
+      <h3 data-key="s5.h">让数据成为生产力</h3>
+      <p data-key="s5.p">手机&nbsp; 17600482090 &nbsp;·&nbsp; 邮箱&nbsp; <a href="mailto:306211150@qq.com">306211150@qq.com</a> &nbsp;·&nbsp; 微信&nbsp; YC_DWK<br>
+      面向全球岗位，接受跨时区协作与异地派遣</p>
+    </div>
+
+    <div class="copyright"><span>© 2026 Du Wenkai · Embodied AI Data Infrastructure</span><span>Three.js / WebGL · Quiet by design</span></div>
+  </section>
+
+</main>
+
+<script src="assets/three.min.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
