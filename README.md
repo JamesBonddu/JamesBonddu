@@ -65,9 +65,6 @@
 - **部署与合规 / Delivery** — `Kubernetes / Docker` `On-prem Delivery` `NetBird` `Observability` `MLPS Level 3`
 - **具身工具链 / Embodied toolchain** — `ROS 2` `LeRobot / HDF5` `UMI / VR Teleop` `Teleoperation` `Sim2Real`
 
-**领域认知**：遥操作与真机 / 仿真 Demonstration 取舍、Sim2Real Gap、RGB-D 与点云、关节编码器与 IMU、六维力 / 力矩、视触觉，跨模态时间对齐；原子技能标签、自动预标与人工精修双轨、质检分级、数据集版本与血缘、失败样本回流；工业场景合规脱敏与规模化运营交付。
-
-**组织与影响**：3 个平台级产品从 0 到 1 主导架构落地，同一单位并行承担 5 条产品线；带领研发团队完成任务分解、排期、方案 / 代码评审与带教，统筹多工厂场景采集运营交付节奏；受邀在 Zilliz Unstructured Data Meetup 做技术分享。
 
 ## 联系
 
